@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋, I'm Sagun</h1>
+<h1 align="center">Hey 👋, I'm Nova</h1>
 
 <h3 align="center">
 🛡️ Cybersecurity Enthusiast • ⚡ Embedded Systems Explorer • 🐍 Python Developer
