@@ -1,4 +1,4 @@
-# Hi, I'm Nova
+# Hi, I'm Sagun
 
 I am a computer science learner focused on understanding how software and computer systems work, with a long-term interest in cybersecurity and security research.
 
