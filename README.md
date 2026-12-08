@@ -1,95 +1,46 @@
-<h1 align="center">Hey 👋, I'm Nova</h1>
+# Hi, I'm Nova
 
-<h3 align="center">
-🛡️ Cybersecurity Enthusiast • ⚡ Embedded Systems Explorer • 🐍 Python Developer
-</h3>
+I am a computer science learner interested in understanding how software and systems work, with a long-term focus on cybersecurity and security research.
 
-<h4 align="center">
-🌐 Networking • ESP32 • Automation • Security Research
-</h4>
+My approach is to build strong fundamentals, document what I learn, and turn concepts into practical projects.
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Cybersecurity+%7C+Networking+%7C+ESP32;Python+Developer+%26+Security+Tool+Builder;Learning+Packet+Analysis+%26+Recon;Learning+%E2%80%A2+Building+%E2%80%A2+Securing" alt="Typing SVG" />
+## Areas I'm Exploring
+
+- **Programming:** C and Python
+- **Systems:** Linux, operating systems, and computer architecture
+- **Networking:** TCP/IP, sockets, and network fundamentals
+- **Security:** Defensive security, digital forensics, reverse engineering, and malware analysis
+- **Low-level computing:** Assembly and embedded systems
+
+These are learning interests and areas I am working toward—not claims of professional expertise.
+
+## Selected Projects
+
+| Project | Description |
+|---|---|
+| [Chat over Sockets](https://github.com/sagun-labs/chat-over-sockets) | A Python TCP chat application exploring client-server communication and socket programming. |
+| [Computer Science Journey](https://github.com/sagun-labs/computer-science-journey) | Notes, experiments, and small projects collected while studying computer science. |
+| [HackingTool fork](https://github.com/sagun-labs/hackingtool) | A fork of [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), kept separate from my original learning projects. |
+
+## Tools I Use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,linux,git,github,vscode,arduino" alt="Python, C, Linux, Git, GitHub, VS Code, and Arduino" />
+</p>
+
+## Current Learning Focus
+
+- Strengthening programming fundamentals in C and Python
+- Learning Linux and operating-system concepts
+- Understanding networking and how applications communicate
+- Building small, understandable projects and documenting the process
+
+## GitHub Activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=sagun-labs&show_icons=true&hide_border=true" alt="GitHub statistics" />
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sagun-labs&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="sagun-labs" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sagun-labs&theme=tokyonight&no-frame=true&row=1&column=6" alt="trophies" />
-</p>
-
----
-
-## 🚀 About Me
-
-- 🔭 Currently building **Python Networking & Security Tools**
-- 🌱 Learning **Packet Analysis • Reconnaissance • Scanning**
-- 💬 Ask me about **Python • Networking • CLI Basics • ESP32**
-- ⚡ Fun fact: **I learn cybersecurity by building real projects**
-
----
-
-## 🧰 Languages & Tools
-
-<p align="center">
-
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=python" width="55" height="55"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=git" width="55" height="55"/>
-</a>
-
-<a href="https://github.com/" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=github" width="55" height="55"/>
-</a>
-
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=linux" width="55" height="55"/>
-</a>
-
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=vscode" width="55" height="55"/>
-</a>
-
-<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-<img src="https://skillicons.dev/icons?i=arduino" width="55" height="55"/>
-</a>
-
-</p>
-
----
-
-## 🛠️ Projects You'll Find Here
-
-🛰️ Networking Tools  
-🔐 Security Utilities  
-🤖 Python Automation Scripts  
-📡 Packet Analysis Projects  
-⚡ ESP32 Experiments  
-🧪 Cybersecurity Learning Projects  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sagun-labs&show_icons=true&theme=tokyonight&hide_border=true" height="180em"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sagun-labs&theme=tokyonight&hide_border=true" height="180em"/>
-</p>
-
----
-
-## 🧠 Current Focus
-
-```bash
-> Learning how systems communicate
-> Building networking & cybersecurity tools
-> Exploring packet analysis and recon
-> Experimenting with ESP32 & embedded systems
+*Learning steadily. Building carefully. Understanding systems from the ground up.*
