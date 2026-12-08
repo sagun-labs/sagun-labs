@@ -1,16 +1,16 @@
 # Hi, I'm Nova
 
-I am a computer science learner interested in understanding how software and systems work, with a long-term focus on cybersecurity and security research.
+I am a computer science learner focused on understanding how software and computer systems work, with a long-term interest in cybersecurity and security research.
 
-My approach is to build strong fundamentals, document what I learn, and turn concepts into practical projects.
+I build my foundation through programming, practical experiments, and clear documentation of what I learn.
 
 ## Areas I'm Exploring
 
 - **Programming:** C and Python
 - **Systems:** Linux, operating systems, and computer architecture
-- **Networking:** TCP/IP, sockets, and network fundamentals
+- **Networking:** Network fundamentals and how applications communicate
 - **Security:** Defensive security, digital forensics, reverse engineering, and malware analysis
-- **Low-level computing:** Assembly and embedded systems
+- **Embedded systems:** Microcontrollers and low-level computing
 
 These are learning interests and areas I am working toward—not claims of professional expertise.
 
@@ -18,8 +18,7 @@ These are learning interests and areas I am working toward—not claims of profe
 
 | Project | Description |
 |---|---|
-| [Chat over Sockets](https://github.com/sagun-labs/chat-over-sockets) | A Python TCP chat application exploring client-server communication and socket programming. |
-| [Computer Science Journey](https://github.com/sagun-labs/computer-science-journey) | Notes, experiments, and small projects collected while studying computer science. |
+| [Computer Science Journey](https://github.com/sagun-labs/computer-science-journey) | Notes, experiments, and small programs collected while studying computer science. |
 | [HackingTool fork](https://github.com/sagun-labs/hackingtool) | A fork of [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), kept separate from my original learning projects. |
 
 ## Tools I Use
@@ -32,7 +31,7 @@ These are learning interests and areas I am working toward—not claims of profe
 
 - Strengthening programming fundamentals in C and Python
 - Learning Linux and operating-system concepts
-- Understanding networking and how applications communicate
+- Understanding networking fundamentals
 - Building small, understandable projects and documenting the process
 
 ## GitHub Activity
