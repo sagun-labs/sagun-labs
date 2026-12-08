@@ -34,11 +34,9 @@ These are learning interests and areas I am working toward—not claims of profe
 - Understanding networking fundamentals
 - Building small, understandable projects and documenting the process
 
-## GitHub Activity
+## Contact
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=sagun-labs&show_icons=true&hide_border=true" alt="GitHub statistics" />
-</p>
+- **Discord:** [Phantom](https://discord.com/users/1579667385961554084)
 
 ---
 
