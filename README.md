@@ -36,7 +36,7 @@ These are learning interests and areas I am working toward—not claims of profe
 
 ## Contact
 
-- **Discord:** [Phantom](https://discord.com/users/1579667385961554084)
+- **Discord Server:** [Join the server](https://discord.gg/ryVdXsCQh)
 
 ---
 
